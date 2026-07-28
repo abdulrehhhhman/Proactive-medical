@@ -2,22 +2,34 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+  Token architecture: primitive -> semantic.
+  Primitives are the raw brand hex values; semantic vars alias them by
+  purpose so components never reference a primitive directly.
+*/
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* Primitive */
+  --color-teal-900: #0f4c4c;
+  --color-orange-500: #d97c4f;
+  --color-cream-50: #faf6ee;
+  --color-sage-100: #e9f1e4;
+  --color-ink-900: #2b3a3a;
+  --color-ink-500: #5c6b6b;
+  --color-white: #ffffff;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Semantic */
+  --color-primary: var(--color-teal-900);
+  --color-accent: var(--color-orange-500);
+  --color-bg: var(--color-cream-50);
+  --color-surface: var(--color-sage-100);
+  --color-text: var(--color-ink-900);
+  --color-text-muted: var(--color-ink-500);
+  --color-on-primary: var(--color-white);
 }
 
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-text);
+  background: var(--color-bg);
 }
 
 @layer utilities {
