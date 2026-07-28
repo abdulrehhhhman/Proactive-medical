@@ -9,19 +9,31 @@
 */
 :root {
   /* Primitive */
-  --color-teal-900: #0f4c4c;
-  --color-orange-500: #d97c4f;
-  --color-cream-50: #faf6ee;
-  --color-sage-100: #e9f1e4;
-  --color-ink-900: #2b3a3a;
-  --color-ink-500: #5c6b6b;
+  --color-teal-950: #0a3736;
+  --color-teal-900: #0f4a49;
+  --color-teal-700: #1d6362;
+  --color-orange-600: #c26a3e;
+  --color-orange-500: #d67a4c;
+  --color-orange-200: #f0c9ae;
+  --color-cream-50: #faf7f0;
+  --color-cream-100: #f3ebdc;
+  --color-sage-100: #e8f0e3;
+  --color-sage-200: #dbe8d2;
+  --color-ink-900: #26332f;
+  --color-ink-500: #5c6b68;
   --color-white: #ffffff;
 
   /* Semantic */
   --color-primary: var(--color-teal-900);
+  --color-primary-dark: var(--color-teal-950);
+  --color-primary-light: var(--color-teal-700);
   --color-accent: var(--color-orange-500);
+  --color-accent-dark: var(--color-orange-600);
+  --color-accent-light: var(--color-orange-200);
   --color-bg: var(--color-cream-50);
+  --color-bg-alt: var(--color-cream-100);
   --color-surface: var(--color-sage-100);
+  --color-surface-dark: var(--color-sage-200);
   --color-text: var(--color-ink-900);
   --color-text-muted: var(--color-ink-500);
   --color-on-primary: var(--color-white);

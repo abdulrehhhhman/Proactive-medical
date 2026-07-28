@@ -82,7 +82,7 @@ export default function AdmissionsPage() {
         <div className="mx-auto max-w-2xl px-gutter text-center">
           <h1
             data-aos="fade-up"
-            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl"
+            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl"
           >
             Your path starts here.
           </h1>
@@ -100,7 +100,7 @@ export default function AdmissionsPage() {
       <section className="bg-surface py-section-sm sm:py-section">
         <div className="mx-auto max-w-3xl px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               How the process works
             </h2>
           </div>
@@ -112,7 +112,7 @@ export default function AdmissionsPage() {
                 data-aos-delay={i * 120}
                 className="relative flex items-start gap-5"
               >
-                <span className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary font-heading text-sm font-semibold text-on-primary">
+                <span className="relative z-10 flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary font-heading text-sm font-semibold text-on-primary shadow-glow-primary">
                   {i + 1}
                 </span>
                 <div className="pt-1.5">
@@ -132,13 +132,13 @@ export default function AdmissionsPage() {
       <section className="py-section-sm sm:py-section">
         <div className="mx-auto grid max-w-container gap-12 px-gutter sm:grid-cols-2">
           <div data-aos="fade-up">
-            <h2 className="font-heading text-2xl font-semibold text-primary">
+            <h2 className="font-heading text-2xl font-semibold text-primary sm:text-3xl">
               Admission requirements
             </h2>
             <ul className="mt-6 flex flex-col gap-4">
               {requirements.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-text">
-                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary/14 to-accent/14 text-primary">
                     <Check size={14} strokeWidth={2.5} aria-hidden />
                   </span>
                   {item}
@@ -147,7 +147,7 @@ export default function AdmissionsPage() {
             </ul>
           </div>
           <div data-aos="fade-up" data-aos-delay="100">
-            <h2 className="font-heading text-2xl font-semibold text-primary">
+            <h2 className="font-heading text-2xl font-semibold text-primary sm:text-3xl">
               What to expect
             </h2>
             <p className="mt-6 leading-relaxed text-text-muted">
@@ -163,7 +163,7 @@ export default function AdmissionsPage() {
       <section className="bg-surface py-section-sm sm:py-section">
         <div className="mx-auto max-w-2xl px-gutter">
           <div data-aos="fade-up" className="text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               Admissions FAQ
             </h2>
           </div>

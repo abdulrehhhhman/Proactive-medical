@@ -82,7 +82,7 @@ export default function RequestABedForm() {
     <section className="py-section-sm sm:py-section">
       <div className="mx-auto max-w-xl px-gutter">
         <div data-aos="fade-up" className="text-center">
-          <h1 className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl">
+          <h1 className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl">
             Request a Bed
           </h1>
           <p className="mx-auto mt-4 max-w-md text-lg leading-relaxed text-text-muted">

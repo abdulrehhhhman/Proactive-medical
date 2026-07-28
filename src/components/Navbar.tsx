@@ -47,7 +47,7 @@ export default function Navbar() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-text transition-colors hover:text-accent"
+              className="relative text-sm font-medium text-text transition-colors duration-200 after:absolute after:-bottom-1 after:left-0 after:h-px after:w-0 after:bg-accent after:transition-all after:duration-300 after:ease-premium hover:text-primary hover:after:w-full"
             >
               {link.label}
             </Link>
@@ -92,7 +92,7 @@ export default function Navbar() {
         aria-hidden={!isOpen}
       />
       <aside
-        className={`fixed right-0 top-0 z-50 flex h-full w-full max-w-xs transform flex-col gap-8 bg-bg px-8 py-8 shadow-card-hover transition-transform duration-300 ease-in-out lg:hidden ${
+        className={`fixed right-0 top-0 z-50 flex h-full w-full max-w-xs transform flex-col gap-8 bg-bg px-8 py-8 shadow-card-hover transition-transform duration-500 ease-premium motion-reduce:transition-none lg:hidden ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
         aria-hidden={!isOpen}

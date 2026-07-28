@@ -48,7 +48,7 @@ export default function ContactPage() {
         <div className="mx-auto max-w-2xl px-gutter text-center">
           <h1
             data-aos="fade-up"
-            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl"
+            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl"
           >
             We&apos;re here to help — reach out anytime.
           </h1>

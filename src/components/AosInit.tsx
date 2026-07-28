@@ -11,8 +11,8 @@ export default function AosInit() {
     ).matches;
 
     AOS.init({
-      duration: prefersReducedMotion ? 0 : 700,
-      easing: "ease-out-cubic",
+      duration: prefersReducedMotion ? 0 : 900,
+      easing: "ease-out-quart",
       once: true,
       offset: 60,
       disable: prefersReducedMotion,

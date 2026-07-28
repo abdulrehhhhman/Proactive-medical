@@ -68,7 +68,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-2xl px-gutter text-center">
           <h1
             data-aos="fade-up"
-            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl"
+            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl"
           >
             Recovery deserves a home that feels like one.
           </h1>
@@ -106,7 +106,7 @@ export default function AboutPage() {
       <section className="py-section-sm sm:py-section">
         <div className="mx-auto max-w-container px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               What guides us day to day
             </h2>
           </div>

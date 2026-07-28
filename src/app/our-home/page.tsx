@@ -45,7 +45,7 @@ export default function OurHomePage() {
         <div className="mx-auto max-w-2xl px-gutter text-center">
           <h1
             data-aos="fade-up"
-            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl"
+            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl"
           >
             Comfortable homes designed for healing.
           </h1>
@@ -83,7 +83,7 @@ export default function OurHomePage() {
       <section className="bg-surface py-section-sm sm:py-section">
         <div className="mx-auto max-w-container px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               Amenities
             </h2>
           </div>
@@ -95,7 +95,7 @@ export default function OurHomePage() {
                 data-aos-delay={i * 60}
                 className="flex items-start gap-3 text-text"
               >
-                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary/14 to-accent/14 text-primary">
                   <Check size={14} strokeWidth={2.5} aria-hidden />
                 </span>
                 {item}
@@ -108,7 +108,7 @@ export default function OurHomePage() {
       <section className="py-section-sm sm:py-section">
         <div className="mx-auto grid max-w-container gap-10 px-gutter sm:grid-cols-2">
           <div data-aos="fade-up">
-            <h2 className="font-heading text-xl font-semibold text-primary">
+            <h2 className="font-heading text-xl font-semibold text-primary sm:text-2xl">
               Community atmosphere
             </h2>
             <p className="mt-3 leading-relaxed text-text-muted">
@@ -118,7 +118,7 @@ export default function OurHomePage() {
             </p>
           </div>
           <div data-aos="fade-up" data-aos-delay="100">
-            <h2 className="font-heading text-xl font-semibold text-primary">
+            <h2 className="font-heading text-xl font-semibold text-primary sm:text-2xl">
               Safe environment
             </h2>
             <p className="mt-3 leading-relaxed text-text-muted">

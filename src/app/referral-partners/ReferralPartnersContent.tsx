@@ -85,7 +85,7 @@ export default function ReferralPartnersContent() {
         <div className="mx-auto max-w-2xl px-gutter text-center">
           <h1
             data-aos="fade-up"
-            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl"
+            className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl"
           >
             Partner with us in recovery.
           </h1>
@@ -128,7 +128,7 @@ export default function ReferralPartnersContent() {
           ) : (
             <>
               <div data-aos="fade-up" className="text-center">
-                <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+                <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
                   Submit a Referral
                 </h2>
               </div>

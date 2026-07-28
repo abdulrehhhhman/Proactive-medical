@@ -5,15 +5,15 @@ type Variant = "primary" | "secondary" | "outline";
 
 const variantStyles: Record<Variant, string> = {
   primary:
-    "bg-accent text-on-primary hover:bg-accent/90 shadow-card hover:shadow-card-hover",
+    "bg-accent text-on-primary hover:bg-accent-dark shadow-card hover:shadow-glow-accent",
   secondary:
-    "bg-primary text-on-primary hover:bg-primary/90 shadow-card hover:shadow-card-hover",
+    "bg-primary text-on-primary hover:bg-primary-dark shadow-card hover:shadow-glow-primary",
   outline:
-    "bg-transparent text-primary border border-primary/30 hover:border-primary hover:bg-primary/5",
+    "bg-transparent text-primary border border-primary/25 hover:border-primary/50 hover:bg-primary/5",
 };
 
 const baseStyles =
-  "inline-flex items-center justify-center gap-2 rounded-button px-6 py-3 text-sm font-semibold tracking-wide transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:pointer-events-none disabled:opacity-50";
+  "inline-flex items-center justify-center gap-2 rounded-button px-6 py-3 text-sm font-semibold tracking-wide transition-all duration-300 ease-premium hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] motion-reduce:transition-colors motion-reduce:hover:translate-y-0 motion-reduce:active:scale-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:pointer-events-none disabled:opacity-50 disabled:hover:translate-y-0 disabled:hover:shadow-card";
 
 interface CommonProps {
   variant?: Variant;

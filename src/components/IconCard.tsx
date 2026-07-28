@@ -25,9 +25,9 @@ export default function IconCard({
   return (
     <Wrapper
       {...wrapperProps}
-      className={`flex flex-col gap-4 rounded-card ${cardBg} p-8 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover ${className}`}
+      className={`group flex flex-col gap-4 rounded-card ${cardBg} p-8 shadow-card transition-all duration-300 ease-premium hover:-translate-y-1 hover:shadow-card-hover motion-reduce:transition-colors motion-reduce:hover:translate-y-0 ${className}`}
     >
-      <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+      <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-primary/12 to-accent/12 text-primary transition-colors duration-300 group-hover:from-primary/16 group-hover:to-accent/16">
         <Icon size={22} strokeWidth={1.75} aria-hidden />
       </div>
       <h3 className="font-heading text-lg font-semibold text-primary">

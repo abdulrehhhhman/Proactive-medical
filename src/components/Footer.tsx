@@ -49,14 +49,14 @@ export default function Footer() {
               <a
                 href={INSTAGRAM_URL}
                 aria-label="Instagram"
-                className="flex h-9 w-9 items-center justify-center rounded-full text-primary transition-colors hover:bg-primary/10"
+                className="flex h-9 w-9 items-center justify-center rounded-full text-primary transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:bg-primary/10 motion-reduce:hover:translate-y-0"
               >
                 <InstagramIcon />
               </a>
               <a
                 href={FACEBOOK_URL}
                 aria-label="Facebook"
-                className="flex h-9 w-9 items-center justify-center rounded-full text-primary transition-colors hover:bg-primary/10"
+                className="flex h-9 w-9 items-center justify-center rounded-full text-primary transition-all duration-300 ease-premium hover:-translate-y-0.5 hover:bg-primary/10 motion-reduce:hover:translate-y-0"
               >
                 <FacebookIcon />
               </a>

@@ -15,15 +15,15 @@ export default function FaqAccordion({ items }: { items: FaqItem[] }) {
         <Accordion.Item
           key={item.question}
           value={`item-${i}`}
-          className="overflow-hidden rounded-card bg-surface"
+          className="overflow-hidden rounded-card bg-surface shadow-card transition-shadow duration-300 hover:shadow-card-hover"
         >
           <Accordion.Header>
-            <Accordion.Trigger className="group flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-base font-semibold text-primary transition-colors hover:text-accent">
+            <Accordion.Trigger className="group flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-base font-semibold text-primary transition-colors duration-200 hover:text-accent-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent">
               {item.question}
               <Plus
                 size={18}
                 strokeWidth={2}
-                className="shrink-0 text-primary transition-transform duration-300 group-data-[state=open]:rotate-45"
+                className="shrink-0 text-primary transition-transform duration-300 ease-premium motion-reduce:transition-none group-data-[state=open]:rotate-45"
                 aria-hidden
               />
             </Accordion.Trigger>

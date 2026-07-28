@@ -6,6 +6,7 @@ import {
   HeartHandshake,
   Home as HomeIcon,
   Phone,
+  Quote,
   ShieldCheck,
   Users,
 } from "lucide-react";
@@ -14,6 +15,8 @@ import IconCard from "@/components/IconCard";
 import ImagePlaceholder from "@/components/ImagePlaceholder";
 import FaqAccordion from "@/components/FaqAccordion";
 import CTASection from "@/components/CTASection";
+import AmbientGlow from "@/components/AmbientGlow";
+import PhotoGallery from "./PhotoGallery";
 
 export const metadata: Metadata = {
   title: "Sober Living in Houston | Proactive Recovery Living",
@@ -185,10 +188,13 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div className="mx-auto grid max-w-container items-start gap-12 px-gutter py-section-sm sm:py-section lg:grid-cols-2">
-          <div data-aos="fade-up" className="flex flex-col gap-6">
-            <h1 className="font-heading text-4xl font-semibold leading-tight text-primary sm:text-5xl lg:text-6xl">
-              A safe place to start <span className="text-accent">again.</span>
+        <AmbientGlow variant="teal" className="-left-32 -top-32" />
+        <AmbientGlow variant="warm" className="-right-40 top-1/3" />
+        <div className="relative mx-auto grid max-w-container items-start gap-12 px-gutter py-section-sm sm:py-section lg:grid-cols-2">
+          <div data-aos="fade-up" className="flex flex-col gap-7">
+            <h1 className="font-heading text-4xl font-semibold leading-[1.05] tracking-tight text-primary sm:text-5xl lg:text-6xl xl:text-7xl">
+              A safe place to start{" "}
+              <span className="text-accent">again.</span>
             </h1>
             <p className="max-w-lg text-lg leading-relaxed text-text-muted">
               Structured, supportive sober living in Houston — a calm place to
@@ -205,7 +211,7 @@ export default function HomePage() {
             </div>
             <a
               href="tel:+17135550142"
-              className="flex w-fit items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-accent"
+              className="flex w-fit items-center gap-2 text-sm font-medium text-primary transition-colors hover:text-accent-dark"
             >
               <Phone size={16} aria-hidden />
               (713) 555-0142
@@ -222,13 +228,13 @@ export default function HomePage() {
           >
             <div
               aria-hidden
-              className="absolute -right-4 -top-4 h-full w-full rounded-card bg-accent/10"
+              className="absolute -right-4 -top-4 h-full w-full rounded-card bg-gradient-to-br from-accent/15 to-primary/10"
             />
             <ImagePlaceholder
               label="Sunlit home interior"
               src={photo("1600210492486-724fe5c67fb0", 600, 750)}
               aspect="aspect-[4/5]"
-              className="relative"
+              className="relative shadow-card-hover"
               priority
             />
           </div>
@@ -241,7 +247,7 @@ export default function HomePage() {
           <span className="text-xs font-semibold uppercase tracking-widest text-accent">
             Our Mission
           </span>
-          <p className="mt-4 font-heading text-2xl font-medium leading-relaxed text-primary sm:text-3xl">
+          <p className="mt-5 font-heading text-2xl font-medium leading-relaxed text-primary sm:text-3xl md:text-4xl">
             We help individuals transition from treatment into independent,
             productive living — through housing, structure, peer support, and
             genuine community.
@@ -253,7 +259,7 @@ export default function HomePage() {
       <section className="py-section-sm sm:py-section">
         <div className="mx-auto max-w-container px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               How we support you
             </h2>
           </div>
@@ -279,7 +285,7 @@ export default function HomePage() {
       <section className="bg-surface py-section-sm sm:py-section">
         <div className="mx-auto max-w-container px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               Why Choose Proactive Recovery Living
             </h2>
           </div>
@@ -306,28 +312,14 @@ export default function HomePage() {
       <section className="py-section-sm sm:py-section">
         <div className="mx-auto max-w-container px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               A look inside our home
             </h2>
+            <p className="mt-3 text-sm text-text-muted">
+              Tap any photo for a closer look.
+            </p>
           </div>
-          <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-3 md:grid-rows-2">
-            {galleryItems.map((item, i) => (
-              <div
-                key={item.label}
-                data-aos="fade-up"
-                data-aos-delay={i * 80}
-                className={item.span}
-              >
-                <ImagePlaceholder
-                  label={item.label}
-                  src={item.src}
-                  aspect={item.aspect}
-                  hoverZoom
-                  className="h-full"
-                />
-              </div>
-            ))}
-          </div>
+          <PhotoGallery items={galleryItems} />
         </div>
       </section>
 
@@ -335,7 +327,7 @@ export default function HomePage() {
       <section className="bg-surface py-section-sm sm:py-section">
         <div className="mx-auto max-w-container px-gutter">
           <div data-aos="fade-up" className="mx-auto max-w-xl text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               Voices from our community
             </h2>
           </div>
@@ -345,16 +337,27 @@ export default function HomePage() {
                 key={t.name}
                 data-aos="fade-up"
                 data-aos-delay={i * 100}
-                className="flex flex-col gap-4 rounded-card bg-bg p-8 shadow-card"
+                className="relative flex flex-col gap-5 overflow-hidden rounded-card bg-bg p-8 shadow-card transition-all duration-300 ease-premium hover:-translate-y-1 hover:shadow-card-hover motion-reduce:hover:translate-y-0"
               >
-                <p className="text-sm italic leading-relaxed text-text">
+                <Quote
+                  size={64}
+                  strokeWidth={1}
+                  className="absolute -right-2 -top-2 text-primary/[0.06]"
+                  aria-hidden
+                />
+                <p className="relative text-sm italic leading-relaxed text-text">
                   &ldquo;{t.quote}&rdquo;
                 </p>
-                <div>
-                  <p className="text-sm font-semibold text-primary">
-                    {t.name}
-                  </p>
-                  <p className="text-xs text-text-muted">{t.role}</p>
+                <div className="relative flex items-center gap-3">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-primary/12 to-accent/12 font-heading text-sm font-semibold text-primary">
+                    {t.name.charAt(0)}
+                  </span>
+                  <div>
+                    <p className="text-sm font-semibold text-primary">
+                      {t.name}
+                    </p>
+                    <p className="text-xs text-text-muted">{t.role}</p>
+                  </div>
                 </div>
               </div>
             ))}
@@ -366,7 +369,7 @@ export default function HomePage() {
       <section className="py-section-sm sm:py-section">
         <div className="mx-auto max-w-2xl px-gutter">
           <div data-aos="fade-up" className="text-center">
-            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl">
+            <h2 className="font-heading text-3xl font-semibold text-primary sm:text-4xl md:text-5xl">
               Frequently asked questions
             </h2>
           </div>

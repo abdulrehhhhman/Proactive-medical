@@ -7,12 +7,12 @@ import type {
 import { ChevronDown } from "lucide-react";
 
 const baseFieldClasses =
-  "w-full rounded-card border bg-bg px-4 py-3 text-base text-text placeholder:text-text-muted/70 transition-colors focus:outline-none focus:ring-2 focus:ring-accent/40";
+  "w-full rounded-card border bg-bg px-4 py-3.5 text-base text-text placeholder:text-text-muted/60 transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-primary/10";
 
 function fieldBorder(invalid?: boolean) {
   return invalid
-    ? "border-accent/60"
-    : "border-primary/15 focus:border-primary/30";
+    ? "border-accent/60 focus:border-accent/60"
+    : "border-primary/12 focus:border-primary/35";
 }
 
 interface InputProps extends InputHTMLAttributes<HTMLInputElement> {
