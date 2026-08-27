@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { getSupabaseClient } from "@/lib/supabase";
 import {
-  ADMISSIONS_EMAIL,
+  RECEPTION_EMAIL,
   renderNotificationHtml,
   sendNotificationEmail,
 } from "@/lib/email";
@@ -27,7 +27,7 @@ export async function POST(request: Request) {
     if (error) throw error;
 
     const emailResult = await sendNotificationEmail({
-      to: ADMISSIONS_EMAIL,
+      to: RECEPTION_EMAIL,
       subject: `New Waitlist Signup — ${full_name}`,
       html: renderNotificationHtml("New Waitlist Signup", [
         { label: "Full name", value: body.full_name },

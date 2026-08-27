@@ -1,9 +1,8 @@
 import { Resend } from "resend";
 
-// TODO: swap to real addresses at launch.
-export const ADMISSIONS_EMAIL = "heyabdulrehman2023@gmail.com"; // will become admissions@proactiverecoveryliving.com
-export const REFERRALS_EMAIL = "heyabdulrehman2023@gmail.com"; // will become referrals@proactiverecoveryliving.com
-export const FROM_EMAIL = "onboarding@resend.dev"; // Resend test sender; will become notifications@proactiverecoveryliving.com
+export const RECEPTION_EMAIL = "admissions@proactiverecoveryliving.com";
+export const REFERRALS_EMAIL = "referrals@proactiverecoveryliving.com";
+export const FROM_EMAIL = "notifications@proactiverecoveryliving.com";
 
 let client: Resend | null = null;
 
